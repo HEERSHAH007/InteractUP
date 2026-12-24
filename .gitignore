@@ -1,0 +1,115 @@
+# ==============================================================================
+# Environment Files & Secrets (API keys, Database URLs, JWT secrets, Cloud keys)
+# Protects: GEMINI_API_KEY, OPENAI_API_KEY, DATABASE_URL, JWT_SECRET,
+#           CLOUDINARY_*, NEXT_PUBLIC_API_URL, NEXT_PUBLIC_CLOUDINARY_*
+# ==============================================================================
+.env
+.env.*
+.env.*.local
+**/.env
+**/.env.*
+*.env
+*.env.local
+backend/.env
+frontend/.env*
+
+# Allow safe placeholder template files (must contain NO real secrets)
+!.env.example
+!**/.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Local JSON data store & temporary files
+backend/data.json
+tmp/
+*.tmp
+temp/
+
+# Private keys, certificates, credentials & auth tokens
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+*.ppk
+*credentials*.json
+*service-account*.json
+*serviceaccount*.json
+client_secret*.json
+firebase-adminsdk*.json
+*.secrets.json
+secrets/
+.secrets/
+.npmrc
+.pypirc
+
+# Local databases & database dumps
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.dump
+*.sql.gz
+*.bak
+
+# Deployment & local tool caches
+.vercel/
+.railway/
+.netlify/
+.turbo/
+
+# ==============================================================================
+# Backend (Python / FastAPI)
+# ==============================================================================
+backend/.venv/
+.venv/
+venv/
+env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==============================================================================
+# Frontend (Node / Next.js / TypeScript)
+# ==============================================================================
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+out/
+build/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+.pnp
+.pnp.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# ==============================================================================
+# OS & Editor Noise
+# ==============================================================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+.idea/
+.vscode/

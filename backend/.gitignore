@@ -1,0 +1,74 @@
+# ==============================================================================
+# Environment Files & Secrets (API keys, Database URLs, JWT secrets, Cloud keys)
+# Protects: GEMINI_API_KEY, OPENAI_API_KEY, DATABASE_URL, JWT_SECRET,
+#           CLOUDINARY_CLOUD_NAME, CLOUDINARY_API_KEY, CLOUDINARY_API_SECRET
+# ==============================================================================
+.env
+.env.*
+.env.*.local
+*.env
+*.env.local
+!.env.example
+
+# Local JSON data store & temporary files
+data.json
+tmp/
+*.tmp
+temp/
+
+# Private keys, certificates, credentials & auth tokens
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+*.ppk
+*credentials*.json
+*service-account*.json
+*serviceaccount*.json
+client_secret*.json
+firebase-adminsdk*.json
+*.secrets.json
+secrets/
+.secrets/
+.pypirc
+
+# Local databases & dumps
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.dump
+*.sql.gz
+*.bak
+
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Deployment, logs & OS/editor noise
+.railway/
+.vercel/
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
