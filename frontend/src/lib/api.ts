@@ -1,5 +1,10 @@
+const DEFAULT_API_URL =
+  process.env.NODE_ENV === "production"
+    ? "https://interactup-production.up.railway.app"
+    : "http://127.0.0.1:8000";
+
 export const API_BASE_URL =
-  process.env.NEXT_PUBLIC_API_URL?.replace(/\/$/, "") || "http://127.0.0.1:8000";
+  process.env.NEXT_PUBLIC_API_URL?.replace(/\/$/, "") || DEFAULT_API_URL;
 
 export const AUTH_TOKEN_KEY = "interactup_auth_token";
 export const AUTH_USER_KEY = "interactup_auth_user";
